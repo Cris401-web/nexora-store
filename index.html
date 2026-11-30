@@ -7,6 +7,85 @@
 <title>NEXORA BEAUTY | Nude Glow</title>
 <meta name="description" content="Discover NEXORA BEAUTY and our Nude Glow lip gloss concept.">
 
+
+/* NEXORA PRODUCT PAGE */
+
+.product-page {
+  padding: 75px 8%;
+  background: #faf7f3;
+}
+
+.product-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.product-visual {
+  background: #eee3dc;
+  padding: 35px;
+  text-align: center;
+}
+
+.product-visual img {
+  width: 100%;
+  max-width: 420px;
+  display: block;
+  margin: auto;
+  object-fit: cover;
+}
+
+.product-info .label {
+  color: #a58262;
+  letter-spacing: 3px;
+  font-size: 11px;
+  margin-bottom: 20px;
+}
+
+.product-info h2 {
+  font-size: 43px;
+  font-weight: 400;
+  margin-bottom: 15px;
+}
+
+.product-info p {
+  color: #806f65;
+  line-height: 1.9;
+  margin: 20px 0;
+}
+
+.product-details {
+  border-top: 1px solid #ded2c9;
+  padding-top: 20px;
+  line-height: 2.2;
+  font-size: 14px;
+}
+
+.coming-soon {
+  margin-top: 25px;
+  background: #493b35;
+  color: white;
+  padding: 17px 25px;
+  display: inline-block;
+  letter-spacing: 2px;
+  font-size: 11px;
+}
+
+@media(max-width:650px) {
+  .product-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .product-page {
+    padding: 50px 5%;
+  }
+
+  .product-info h2 {
+    font-size: 35px;
+  }
+}
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Arial,sans-serif;background:#faf7f3;color:#493b35}
@@ -57,6 +136,47 @@ nav a{margin-left:9px;font-size:9px}
 </nav>
 </header>
 
+
+<section class="product-page" id="nude-glow">
+
+  <div class="product-layout">
+
+    <div class="product-visual">
+      <img
+        src="https://images.unsplash.com/photo-1631214524020-7e18db9a8f92?w=800"
+        alt="Nexora Nude Glow product concept"
+      >
+    </div>
+
+    <div class="product-info">
+
+      <div class="label">
+        NEXORA BEAUTY · COLLECTION 001
+      </div>
+
+      <h2>NUDE GLOW</h2>
+
+      <p>
+        Discover the beauty of simplicity.
+        A delicate Milky Beige lip gloss concept
+        designed for an elegant everyday look.
+      </p>
+
+      <div class="product-details">
+        <div><strong>Shade:</strong> Milky Beige</div>
+        <div><strong>Finish:</strong> Glossy concept</div>
+        <div><strong>Packaging:</strong> Clear tube & gold cap</div>
+        <div><strong>Collection:</strong> Nude Glow 001</div>
+      </div>
+
+      <div class="coming-soon">
+        COMING SOON
+      </div>
+
+    </div>
+  </div>
+
+</section>
 <section class="hero" id="home">
 <small>WELCOME TO NEXORA BEAUTY</small>
 <h1>YOUR BEAUTY.<br>YOUR GLOW.</h1>
