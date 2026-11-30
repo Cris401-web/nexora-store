@@ -1,147 +1,113 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ro">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Nexora - Smart Finds. Better Living.">
-  <title>NEXORA | Smart Finds. Better Living.</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXORA — Smart Finds. Better Living.</title>
+<meta name="description" content="Descoperă colecția Nexora de produse moderne pentru casă și lifestyle.">
 
-    body {
-      font-family: Arial, sans-serif;
-      background: #f7f5f0;
-      color: #20201e;
-    }
-
-    header {
-      padding: 25px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: #fff;
-    }
-
-    .logo {
-      font-size: 27px;
-      font-weight: 900;
-      letter-spacing: 3px;
-    }
-
-    nav a {
-      color: #20201e;
-      text-decoration: none;
-      margin-left: 24px;
-      font-size: 13px;
-    }
-
-    .hero {
-      min-height: 570px;
-      padding: 100px 8%;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      background: #e9e3d8;
-    }
-
-    .hero p {
-      letter-spacing: 4px;
-      font-size: 12px;
-      margin-bottom: 25px;
-    }
-
-    h1 {
-      font-size: clamp(45px, 8vw, 85px);
-      line-height: 1.05;
-      max-width: 700px;
-    }
-
-    .subtitle {
-      font-size: 17px;
-      margin: 25px 0;
-      letter-spacing: 0;
-      line-height: 1.6;
-    }
-
-    .button {
-      display: inline-block;
-      width: fit-content;
-      padding: 17px 30px;
-      background: #20201e;
-      color: white;
-      text-decoration: none;
-      font-size: 12px;
-      letter-spacing: 2px;
-    }
-
-    .collection {
-      padding: 75px 8%;
-      text-align: center;
-    }
-
-    .collection h2 {
-      font-size: 32px;
-      margin-bottom: 15px;
-    }
-
-    .collection p {
-      color: #777;
-      margin-bottom: 30px;
-    }
-
-    footer {
-      background: #20201e;
-      color: white;
-      padding: 35px 8%;
-      text-align: center;
-    }
-
-    @media(max-width:600px) {
-      header { padding: 20px 5%; }
-      nav a { margin-left: 10px; font-size: 11px; }
-      .hero { min-height: 470px; padding: 70px 7%; }
-    }
-  </style>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#faf9f6;color:#292821}
+header{height:80px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#fff}
+.logo{font-size:27px;font-weight:800;letter-spacing:4px}
+nav a{margin-left:25px;text-decoration:none;color:#292821;font-size:12px;letter-spacing:1px}
+.hero{padding:110px 8%;background:#eae5dc;min-height:440px;display:flex;flex-direction:column;justify-content:center}
+.hero small{letter-spacing:4px;margin-bottom:25px}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.08;max-width:750px;font-weight:500}
+.hero p{margin:25px 0;color:#666;font-size:16px;line-height:1.7}
+.btn{display:inline-block;background:#292821;color:white;text-decoration:none;padding:17px 28px;font-size:12px;letter-spacing:2px;width:fit-content}
+.section{padding:75px 8%}
+.section-title{text-align:center;margin-bottom:40px}
+.section-title h2{font-size:32px;font-weight:500;margin-bottom:12px}
+.section-title p{color:#777;font-size:14px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.product{background:#fff;padding-bottom:22px}
+.product img{width:100%;aspect-ratio:1/1;object-fit:cover;background:#eee}
+.product h3{font-size:16px;margin:17px 15px 8px;font-weight:500}
+.product p{margin:0 15px;color:#777;font-size:14px}
+.product button{margin:15px;background:#292821;color:white;border:0;padding:12px 18px;cursor:pointer}
+.about{text-align:center;background:#eee9e0;padding:75px 12%}
+.about h2{font-size:30px;font-weight:500;margin-bottom:18px}
+.about p{color:#666;line-height:1.8}
+footer{background:#292821;color:white;text-align:center;padding:40px 15px}
+footer p{font-size:12px;margin-top:12px;color:#ddd}
+@media(max-width:650px){
+header{padding:0 5%}
+nav a{margin-left:9px;font-size:10px}
+.logo{font-size:21px}
+.hero{padding:75px 7%}
+.products{grid-template-columns:1fr 1fr;gap:12px}
+.product h3{font-size:14px}
+.section{padding:55px 5%}
+}
+</style>
 </head>
+
 <body>
+<header>
+<div class="logo">NEXORA.</div>
+<nav>
+<a href="#home">HOME</a>
+<a href="#shop">SHOP</a>
+<a href="#about">ABOUT</a>
+</nav>
+</header>
 
-  <header>
-    <div class="logo">NEXORA.</div>
-    <nav>
-      <a href="#home">HOME</a>
-      <a href="#shop">SHOP</a>
-      <a href="#about">ABOUT</a>
-    </nav>
-  </header>
+<section class="hero" id="home">
+<small>WELCOME TO NEXORA</small>
+<h1>SMART FINDS.<br>BETTER LIVING.</h1>
+<p>Simple products. Beautiful spaces.<br>Discover something special for everyday life.</p>
+<a class="btn" href="#shop">EXPLORE COLLECTION</a>
+</section>
 
-  <section class="hero" id="home">
-    <p>WELCOME TO NEXORA</p>
-    <h1>SMART FINDS.<br>BETTER LIVING.</h1>
-    <p class="subtitle">
-      Discover products that make everyday living better.
-    </p>
-    <a class="button" href="#shop">EXPLORE COLLECTION</a>
-  </section>
+<section class="section" id="shop">
+<div class="section-title">
+<h2>OUR COLLECTION</h2>
+<p>Thoughtful essentials for modern living.</p>
+</div>
 
-  <section class="collection" id="shop">
-    <h2>OUR COLLECTION</h2>
-    <p>Discover your new everyday essentials.</p>
-    <a class="button" href="#about">DISCOVER NEXORA</a>
-  </section>
+<div class="products">
+<div class="product">
+<img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=600" alt="Home decor">
+<h3>Home Essentials</h3>
+<p>Discover our collection</p>
+<button onclick="contact('Home Essentials')">DISCOVER</button>
+</div>
 
-  <section class="collection" id="about">
-    <h2>ABOUT NEXORA</h2>
-    <p>Smart finds. Thoughtful choices. Better living.</p>
-  </section>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=600" alt="Workspace">
+<h3>Workspace Style</h3>
+<p>Everyday organization</p>
+<button onclick="contact('Workspace Style')">DISCOVER</button>
+</div>
 
-  <footer>
-    <div class="logo">NEXORA.</div>
-    <p style="margin-top:15px">Smart Finds. Better Living.</p>
-    <p style="margin-top:15px;font-size:12px">
-      © 2026 NEXORA. All rights reserved.
-    </p>
-  </footer>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?w=600" alt="Lifestyle">
+<h3>Lifestyle Finds</h3>
+<p>Little things, better days</p>
+<button onclick="contact('Lifestyle Finds')">DISCOVER</button>
+</div>
+</div>
+</section>
 
+<section class="about" id="about">
+<h2>ABOUT NEXORA</h2>
+<p>We believe that everyday life deserves thoughtful details. Nexora brings together simple, practical and beautiful finds for modern living.</p>
+</section>
+
+<footer>
+<div class="logo">NEXORA.</div>
+<p>SMART FINDS. BETTER LIVING.</p>
+<p>© 2026 NEXORA. All rights reserved.</p>
+</footer>
+
+<script>
+function contact(product){
+const message="Hello Nexora! I am interested in: "+product;
+window.location.href="mailto:contact@nexora.com?subject="+encodeURIComponent(message);
+}
+</script>
 </body>
 </html>
